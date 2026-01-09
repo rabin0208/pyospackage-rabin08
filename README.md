@@ -2,30 +2,49 @@
 
 |        |        |
 |--------|--------|
-| Package | [![Latest PyPI Version](https://img.shields.io/pypi/v/pyospackage-rabin08.svg)](https://pypi.org/project/pyospackage-rabin08/) [![Supported Python Versions](https://img.shields.io/pypi/pyversions/pyospackage-rabin08.svg)](https://pypi.org/project/pyospackage-rabin08/)  |
-| Meta   | [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md) |
+| Package | [![Latest Test PyPI Version](https://img.shields.io/badge/test--pypi-v0.1.0-blue)](https://test.pypi.org/project/pyospackage_rabin08/) [![Supported Python Versions](https://img.shields.io/badge/python-%3E%3D3.10-blue)](https://test.pypi.org/project/pyospackage_rabin08/)  |
+| Meta   | [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) |
 
-*TODO: the above badges that indicate python version and package version will only work if your package is on PyPI.
-If you don't plan to publish to PyPI, you can remove them.*
+**pyospackage-rabin08** is a toy Python package created for learning purposes. It provides simple mathematical functions for adding numbers together.
 
-pyospackage-rabin08 is a project that (describe what it does here).
+## Installation
 
-## Get started
-
-You can install this package into your preferred Python environment using pip:
+You can install this package from test PyPI into your preferred Python environment using pip:
 
 ```bash
-$ pip install pyospackage-rabin08
+pip install -i https://test.pypi.org/simple/ pyospackage-rabin08
 ```
 
-TODO: Add a brief example of how to use the package to this section
+
+> **Note:** This package is published on test PyPI for educational purposes. For production use, packages should be published to the main PyPI repository.
+
+## Get Started
 
 To use pyospackage-rabin08 in your code:
 
 ```python
->>> import pyospackage-rabin08
->>> pyospackage-rabin08.hello_world()
+>>> from pyospackage_rabin08.example import add_numbers
+>>> add_numbers(3, 5)
+8
+>>> add_numbers(-2, 7)
+5
 ```
+
+## Features
+
+- `add_numbers(a, b)`: Add two numbers together and return the result
+
+## Development
+
+This package was created following the pyOpenSci Python Package Guide.
+
+## Requirements
+
+- Python >= 3.10
+
+## Contributing
+
+Contributions are welcome! Please read our Code of Conduct and Contributing Guidelines before getting started.
 
 ## Copyright
 
